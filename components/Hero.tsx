@@ -1,6 +1,7 @@
 import React from 'react';
 import { ShieldCheck, Zap, Flame, ChevronRight, ChevronDown, Gift } from 'lucide-react';
 import { useSound } from '../hooks/useSound';
+import { trackCTAClick } from '../lib/analytics';
 
 const COIN_CDN = 'https://cdn.jsdelivr.net/gh/atomiclabs/cryptocurrency-icons@1a63530be6e374711a8554f31b17e4cb92c25fa5/128/color';
 
@@ -84,7 +85,10 @@ const Hero: React.FC = () => {
             target="_blank"
             rel="noopener noreferrer"
             onMouseEnter={playHover}
-            onClick={playClick}
+            onClick={() => {
+              playClick();
+              trackCTAClick('CLAIM BONUS', 'https://casin0x.com/join');
+            }}
             className="group relative w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-brand-gold to-[#d4922e] text-black rounded-sm font-black text-sm tracking-[0.1em] hover:from-brand-gold-light hover:to-brand-gold transition-all duration-500 flex items-center justify-center gap-3 shadow-[0_5px_25px_rgba(200,117,42,0.4)] overflow-hidden"
           >
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent translate-x-[-100%] group-hover:animate-shimmer"></div>
@@ -96,6 +100,7 @@ const Hero: React.FC = () => {
             onMouseEnter={playHover}
             onClick={() => {
               playClick();
+              trackCTAClick('HOW IT WORKS', '#how-it-works');
               document.getElementById('how-it-works')?.scrollIntoView({ behavior: 'smooth' });
             }}
             className="group w-full sm:w-auto px-8 py-4 bg-transparent border border-brand-gold/40 text-brand-gold-light rounded-sm font-bold text-sm tracking-[0.1em] transition-all duration-500 hover:border-brand-gold hover:shadow-[0_0_20px_rgba(200,117,42,0.15)] flex items-center justify-center gap-3"

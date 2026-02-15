@@ -1,6 +1,7 @@
 import React from 'react';
 import { Mail, Send } from 'lucide-react';
 import Logo from './Logo';
+import { trackCTAClick, trackLinkClick } from '../lib/analytics';
 
 const Footer: React.FC = () => {
   const paymentMethods = [
@@ -30,7 +31,11 @@ const Footer: React.FC = () => {
                </div>
                <div>
                   <p className="text-[10px] text-gray-600 uppercase tracking-wider font-bold mb-0.5">Support</p>
-                  <a href="mailto:support@casin0x.com" className="text-xs text-white hover:text-brand-gold transition-colors font-medium block">
+                  <a
+                    href="mailto:support@casin0x.com"
+                    onClick={() => trackLinkClick('Support Email', 'mailto:support@casin0x.com')}
+                    className="text-xs text-white hover:text-brand-gold transition-colors font-medium block"
+                  >
                     support@casin0x.com
                   </a>
                </div>
@@ -40,7 +45,13 @@ const Footer: React.FC = () => {
           <div className="md:ml-auto w-full max-w-sm">
              <h4 className="text-white font-bold text-xs uppercase tracking-[0.2em] mb-6 md:text-right">Claim Your Bonus</h4>
              <div className="space-y-6">
-                <a href="https://casin0x.com/join" className="w-full block" target="_blank" rel="noopener noreferrer">
+                <a
+                  href="https://casin0x.com/join"
+                  className="w-full block"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackCTAClick('JOIN NOW', 'https://casin0x.com/join')}
+                >
                     <button className="w-full py-4 bg-brand-red border border-brand-gold/40 rounded-sm text-white font-bold text-xs tracking-[0.2em] hover:bg-brand-red-light transition-all duration-500 flex items-center justify-center gap-3 shadow-lg">
                         JOIN NOW
                     </button>
@@ -49,10 +60,22 @@ const Footer: React.FC = () => {
                 <div className="bg-white/[0.02] rounded-sm p-5 border border-white/5">
                     <p className="text-[9px] text-gray-600 mb-4 text-center uppercase tracking-[0.2em] font-bold">Fast Connect</p>
                     <div className="flex justify-center gap-3">
-                        <a href="https://casin0x.com/join" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-[#229ED9]/10 border border-[#229ED9]/20 rounded-sm text-[10px] font-bold text-[#229ED9] hover:bg-[#229ED9]/20 cursor-pointer transition-colors duration-300 tracking-wide">
+                        <a
+                          href="https://casin0x.com/join"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => trackLinkClick('Fast Connect - Telegram', 'https://casin0x.com/join')}
+                          className="flex items-center gap-2 px-4 py-2 bg-[#229ED9]/10 border border-[#229ED9]/20 rounded-sm text-[10px] font-bold text-[#229ED9] hover:bg-[#229ED9]/20 cursor-pointer transition-colors duration-300 tracking-wide"
+                        >
                             <Send className="w-3 h-3" /> TELEGRAM
                         </a>
-                        <a href="https://casin0x.com/join" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-sm text-[10px] font-bold text-white hover:bg-white/10 cursor-pointer transition-colors duration-300 tracking-wide">
+                        <a
+                          href="https://casin0x.com/join"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => trackLinkClick('Fast Connect - Gmail', 'https://casin0x.com/join')}
+                          className="flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-sm text-[10px] font-bold text-white hover:bg-white/10 cursor-pointer transition-colors duration-300 tracking-wide"
+                        >
                             GMAIL
                         </a>
                     </div>
