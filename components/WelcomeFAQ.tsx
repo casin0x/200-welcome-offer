@@ -37,6 +37,7 @@ const WelcomeFAQ: React.FC = () => {
                     playClick();
                     setOpenIndex(isOpen ? null : index);
                   }}
+                  aria-expanded={isOpen}
                   className="w-full flex items-center justify-between p-5 text-left group"
                 >
                   <div className="flex items-start gap-3 flex-1">

@@ -56,6 +56,15 @@ const Footer: React.FC = () => {
                         JOIN NOW
                     </button>
                 </a>
+                <a
+                  href="https://vip.casin0x.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackLinkClick('Check VIP Status — Footer', 'https://vip.casin0x.com')}
+                  className="block text-center text-[10px] text-gray-500 hover:text-brand-gold transition-colors font-medium tracking-wide mt-2"
+                >
+                  Check Your VIP Status →
+                </a>
 
                 <div className="bg-white/[0.02] rounded-sm p-5 border border-white/5">
                     <p className="text-[9px] text-gray-600 mb-4 text-center uppercase tracking-[0.2em] font-bold">Fast Connect</p>

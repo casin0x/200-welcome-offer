@@ -70,11 +70,11 @@ const Hero: React.FC = () => {
         </h1>
 
         <p className="text-sm md:text-base text-gray-500 font-bold tracking-[0.15em] uppercase mt-3 mb-1.5">
-          TRIPLE YOUR BANKROLL. PLAY WITH 3X.
+          DEPOSIT $25 TO $100. UP TO $200 REWARD.
         </p>
 
         <p className="text-base md:text-lg text-gray-400 max-w-xl mx-auto mb-6 font-light leading-relaxed">
-          Deposit <span className="text-white font-medium">any amount</span> and get a <span className="text-brand-gold font-semibold">200% match</span> instantly. <br className="hidden md:block" />
+          Choose your tier from <span className="text-white font-medium">$25 to $100</span> and unlock a <span className="text-brand-gold font-semibold">200% reward</span> when you hit the wager target. <br className="hidden md:block" />
           Crypto deposits. No KYC under $10K. Start winning today.
         </p>
 
@@ -109,6 +109,19 @@ const Hero: React.FC = () => {
             <span className="text-brand-gold-light font-bold tracking-widest">HOW IT WORKS</span>
           </button>
         </div>
+
+        {/* VIP Dashboard Link */}
+        <p className="text-center mt-4">
+          <a
+            href="https://vip.casin0x.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => trackCTAClick('Check VIP Status — Hero', 'https://vip.casin0x.com')}
+            className="text-[11px] text-gray-500 hover:text-brand-gold transition-colors font-medium tracking-wide"
+          >
+            Already a member? <span className="underline underline-offset-2">Check your VIP status</span>
+          </a>
+        </p>
       </div>
 
       {/* Trust Badges Bar */}
@@ -119,8 +132,8 @@ const Hero: React.FC = () => {
               <Zap className="text-brand-gold w-3.5 h-3.5" />
             </div>
             <div className="text-left">
-              <div className="text-white font-bold text-[11px] tracking-widest uppercase">200% Match</div>
-              <div className="text-[8px] text-gray-500 font-medium tracking-wide">ON FIRST DEPOSIT</div>
+              <div className="text-white font-bold text-[11px] tracking-widest uppercase">4 Bonus Tiers</div>
+              <div className="text-[8px] text-gray-500 font-medium tracking-wide">$25 — $100 DEPOSIT</div>
             </div>
           </div>
           <div className="flex items-center gap-3 group cursor-default">

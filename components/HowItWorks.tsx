@@ -20,7 +20,7 @@ const steps = [
     number: '03',
     icon: PartyPopper,
     title: 'Get 200% Bonus',
-    description: 'Your bonus is credited instantly. Deposit $100, play with $300. Start playing with 3x your deposit.',
+    description: 'Choose your tier from $25 to $100. Hit the wager target for your tier, and your 200% reward (up to $200) is unlocked.',
   },
 ];
 

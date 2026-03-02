@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://casin0x.com/200/sitemap.xml

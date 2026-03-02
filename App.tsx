@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import Hero from './components/Hero';
 import HowItWorks from './components/HowItWorks';
+import TierTable from './components/TierTable';
 import WelcomeFAQ from './components/WelcomeFAQ';
 import LeadCapture from './components/LeadCapture';
 import Footer from './components/Footer';
@@ -17,6 +18,7 @@ function App() {
       <main className="relative z-10">
         <Hero />
         <HowItWorks />
+        <TierTable />
         <WelcomeFAQ />
         <LeadCapture />
         <Footer />
